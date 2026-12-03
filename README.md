@@ -1,27 +1,19 @@
-### Hello World!! 👋
+### Hi, I'm Yohe 👋
 
-![Email Badge](https://img.shields.io/badge/yh@yohe.pro-red?style=flat&logo=maildotru&logoColor=blue&label=email&labelColor=gray)
-![Email Badge](https://img.shields.io/badge/Wangjvyuan2001%40outlook.com-blue?style=flat&logo=maildotru&logoColor=blue&label=email&labelColor=gray)
+I'm a full-stack developer and graphic designer. I build web applications and design research figures, data visualizations, posters, and covers.
 
-<div align="center">
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&duration=2000&pause=500&color=82F700&background=EEFF1600&center=true&vCenter=true&multiline=true&width=435&height=70&separator=%3C&lines=I+don%E2%80%99t+follow+best+practices;+%3CI+set+them." alt="Typing SVG" />
-</a>
-</div>
+- 🔭 I work on text understanding in NLP and retrieval-augmented generation (RAG) for large language models.
+- 🚀 I previously led a 20-person AI startup team.
+- 🛍️ I used AI tools to help grow a cross-border e-commerce store. The store reached 1M+ in volume, earned a Star Seller badge, and received more than 100 official platform recommendations.
+- 📫 You can reach me at [Gmail](mailto:wangjvyuan2001@gmail.com), [Outlook](mailto:Wangjvyuan2001@outlook.com), or [yohe.pro](mailto:yh@yohe.pro).
 
-- I'm a <strong>Digital Nomad</strong> 🌍, <strong>Full-Stack Developer</strong> 💻, and <strong>Graphic Designer</strong> 🎨 — passionate about creating innovative solutions and exploring the world while coding.
-- 🔭 I am working on text understanding in natural language processing, and RAG in the LLM domain.
-- 🎨 Full-stack by day, visual tinkerer by night — web design, academic figures, data graphics, posters, ticket designs, covers… if it can be drawn, I’m probably already sketching it.
-- 🚀 Previously led a 20-human AI startup crew. Still proud no one quit because of me.
-- 🛍️ Leveraged AI to scale a cross-border e-commerce store to 1000k+ volume, snagging a "Star Seller" badge. Oh, and I also scored 100+ "Official Platform Recommendations"—a tag so notoriously hard to get it usually requires a minor miracle. I guess I overachieved.
-- 📫 How to reach me:  [wangjvyuan2001@gmail.com](mailto:wangjvyuan2001@gmail.com)
+#### Contributions
 
-#### How to contribute
-- 🤝 I am very open to contributions and feedback! If you have any suggestions or ideas for my project, please feel free to put them in an issue and I'll respond as soon as possible.
+Feedback and contributions are welcome. If you find a bug or have an idea, feel free to open an issue in the relevant repository.
 
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=py,java,cpp,js,r,nodejs,pytorch,django,flask,spring,vue,mysql,ps" />
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,r,nodejs,pytorch,django,flask,spring,vue,mysql,ps" alt="Programming languages, frameworks, and design tools" />
 </p>
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=linux,docker,nginx,vscode,pycharm,idea,vim,anaconda,matlab,notion,md,latex,ai" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,vscode,pycharm,idea,vim,anaconda,matlab,notion,md,latex,ai" alt="Development and documentation tools" />
 </p>
