@@ -1,19 +1,19 @@
 ### Hi, I'm Yohe 👋
 
-I'm a full-stack developer and graphic designer. I build web applications and design research figures, data visualizations, posters, and covers.
+[Personal Website](https://eternityjune25.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=21p1dyUAAAAJ&hl=zh-CN) · [Email](mailto:wangjvyuan2001@gmail.com)
 
-- 🔭 I work on text understanding in NLP and retrieval-augmented generation (RAG) for large language models.
-- 🚀 I previously led a 20-person AI startup team.
-- 🛍️ I used AI tools to help grow a cross-border e-commerce store. The store reached 1M+ in volume, earned a Star Seller badge, and received more than 100 official platform recommendations.
-- 📫 You can reach me at [Gmail](mailto:wangjvyuan2001@gmail.com), [Outlook](mailto:Wangjvyuan2001@outlook.com), or [yohe.pro](mailto:yh@yohe.pro).
+I'm a master's student at South China University of Technology. I work on search ranking, long-context retrieval-augmented generation (RAG), and LLM agents. As an intern on the WeChat Search team, I worked on reranking and personalized query rewriting for video search.
 
-#### Contributions
+#### Selected Projects
 
-Feedback and contributions are welcome. If you find a bug or have an idea, feel free to open an issue in the relevant repository.
+- **ComoRAG** (AAAI 2026 Poster) — An open-source RAG system that uses iterative retrieval and memory to reason over long documents.
+- **WeSEAL** (SIGIR 2026 Oral) — A lightweight reranker deployed in WeChat Channels Search.
+- **MVISU-Bench** (ACM Multimedia 2025 Oral) — A bilingual benchmark for evaluating mobile agents on real-world tasks.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,r,nodejs,pytorch,django,flask,spring,vue,mysql,ps" alt="Programming languages, frameworks, and design tools" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,vscode,pycharm,idea,vim,anaconda,matlab,notion,md,latex,ai" alt="Development and documentation tools" />
-</p>
+#### Beyond Research
+
+- I previously led a 20-person team at an AI startup.
+- I used AI tools to help grow a cross-border online store to **US$1 million in sales**. The store earned a Star Seller badge and was featured in the platform's official recommendations more than 100 times.
+- I also build web apps and design research figures, data visualizations, and posters.
+
+If you have feedback or find a bug, feel free to open an issue in the relevant repository.
